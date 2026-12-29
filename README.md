@@ -1,6 +1,6 @@
 # Hollowlight launcher
 
-Downloads and updates for the game Hollowlight, a private co-op test build.
+Downloads and updates for the game Hollowlight, a private co-op test build!
 
 1. Get the launcher from the [latest release](https://github.com/envydie-ai/hollowlight-launcher/releases/latest) (`HollowlightLauncher.exe`).
 2. Type in the access code you were given.
